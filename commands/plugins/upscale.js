@@ -1,4 +1,4 @@
-const { bot, upscale } = require('../lib')
+const { bot, upscale } = require('../../lib/index')
 
 bot(
   {

@@ -1,4 +1,4 @@
-const { bot, getData, setData } = require('../lib')
+const { bot, getData, setData } = require('../../lib/index')
 const fetch = require('node-fetch')
 
 const DB_KEY = 'alinks_settings'

@@ -1,4 +1,4 @@
-const { bot } = require('../lib/')
+const { bot } = require('../../lib/index')
 const fs = require('fs')
 const { exec } = require('child_process')
 

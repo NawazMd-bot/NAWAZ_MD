@@ -1,4 +1,4 @@
- const { bot, getJson } = require('../lib')
+ const { bot, getJson } = require('../../lib/index')
 
 bot(
 	{

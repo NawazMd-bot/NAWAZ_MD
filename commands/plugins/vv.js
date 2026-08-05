@@ -1,4 +1,4 @@
-const { bot, forwardOrBroadCast, parsedJid } = require('../lib')
+const { bot, forwardOrBroadCast, parsedJid } = require('../../lib/index')
 
 bot(
   {

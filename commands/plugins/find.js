@@ -1,4 +1,4 @@
-const { bot, audioCut, fetch } = require('../lib')
+const { bot, audioCut, fetch } = require('../../lib/index')
 const FormData = require('form-data')
 const crypto = require('crypto')
 

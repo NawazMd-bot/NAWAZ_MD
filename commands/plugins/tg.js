@@ -1,5 +1,5 @@
 const fs = require('fs')
-const { bot, isUrl, getTelegramStickers, sticker, getBuffer, sleep } = require('../lib/')
+const { bot, isUrl, getTelegramStickers, sticker, getBuffer, sleep } = require('../../lib/index')
 bot(
   {
     pattern: 'tg ?(.*)',

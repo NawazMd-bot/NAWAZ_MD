@@ -4,7 +4,7 @@ const {
 	parsedJid,
 	getBuffer,
 	genThumbnail,
-} = require('../lib/')
+} = require('../../lib/index')
 
 const url1 = 'https://i1.sndcdn.com/avatars-000600452151-38sfei-t500x500.jpg'
 

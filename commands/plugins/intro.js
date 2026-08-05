@@ -1,4 +1,4 @@
-const { bot, getBuffer, jidToNum, genThumbnail } = require('../lib/')
+const { bot, getBuffer, jidToNum, genThumbnail } = require('../../lib/index')
 const image = 'https://i.imgur.com/0WBZacj.jpeg'
 const logo = 'https://i.imgur.com/0WBZacj.jpeg'
 

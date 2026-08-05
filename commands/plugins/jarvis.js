@@ -1,4 +1,4 @@
-const { bot, getData, setData } = require('../lib/');
+const { bot, getData, setData } = require('../../lib/index');
 
 // 🔹 Defaults
 const DEFAULTS = {

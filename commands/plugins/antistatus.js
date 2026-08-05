@@ -1,4 +1,4 @@
-const { bot, getVars, setVar } = require('../lib/');
+const { bot, getVars, setVar } = require('../../lib/index');
 
 const warnCount = new Map();
 

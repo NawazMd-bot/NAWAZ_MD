@@ -1,4 +1,4 @@
-const { bot, forwardOrBroadCast } = require('../lib/');
+const { bot, forwardOrBroadCast } = require('../../lib/index');
 
 bot(
   {

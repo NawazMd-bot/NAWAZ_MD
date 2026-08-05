@@ -1,4 +1,4 @@
-const { rmComma, bot, jidToNum, getVars, setVar } = require('../lib')
+const { rmComma, bot, jidToNum, getVars, setVar } = require('../../lib/index')
 
 bot(
   {

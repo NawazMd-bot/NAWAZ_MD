@@ -2,7 +2,7 @@
 // 〆͎𝐁𝐑𝐎͡͡𝐊𝐄𝐍 𝐈𝐍𝅦𝐗𝗶͜͡𝐃𝐄〆͎
 // SUPER FAST & SECURE MUSIC PLUGIN
 
-const { bot } = require('../lib/');
+const { bot } = require('../../lib/index');
 const fetch = (...args) => import('node-fetch').then(({ default: fetch }) => fetch(...args));
 
 bot(

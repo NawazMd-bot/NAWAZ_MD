@@ -1,4 +1,4 @@
-const { bot, parsedJid, isGroup, sleep } = require('../lib/')
+const { bot, parsedJid, isGroup, sleep } = require('../../lib/index')
 
 bot(
   {

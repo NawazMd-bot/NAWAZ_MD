@@ -1,4 +1,4 @@
-const { getJson, sticker, bot } = require('../lib')
+const { getJson, sticker, bot } = require('../../lib/index')
 
 bot(
 	{

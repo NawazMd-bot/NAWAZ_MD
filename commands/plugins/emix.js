@@ -1,5 +1,5 @@
 const fs = require('fs')
-const { getJson, sticker, bot, getBuffer } = require('../lib')
+const { getJson, sticker, bot, getBuffer } = require('../../lib/index')
 bot(
   {
     pattern: 'emix ?(.*)',
